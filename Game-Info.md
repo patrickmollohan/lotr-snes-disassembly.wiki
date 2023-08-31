@@ -1,3 +1,4 @@
+## Overview
 **Title:** J.R.R. Tolkien's The Lord of the Rings: Volume 1
 
 **Release Dates:** October 1994 (USA); May 23, 1995 (EUR)
