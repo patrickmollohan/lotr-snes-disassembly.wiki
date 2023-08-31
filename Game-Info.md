@@ -52,3 +52,10 @@
 **Checksum Complement:** 0x6111 (USA), 0x38D0 (EUR), 0x6113 (GER)
 
 **Checksum:** 0x9EEE (USA), 0xC72F (EUR), 0x9EEC (GER)
+
+## ROM Checksums (Headerless)
+| Region  |   CRC32  |                   SHA-1                  | Header Checksum | Checksum Complement |
+|:--------|:--------:|:----------------------------------------:|:---------------:|:-------------------:|
+| USA     | CD2150C8 | 030E314CBA8FAAE4081F8056521126916E5E0ADA |       9EEE      |         6111        |
+| Europe  | 247C17D3 | 5EE8E70B0D80821274CC8689C4DB22215B5AE52F |       C72F      |         38D0        |
+| Germany | 8B172B4E | D0A54A6E4E7C27FD6DA23AD53201679272F9AC04 |       9EEC      |         6113        |
