@@ -51,4 +51,4 @@
 
 **Checksum Complement:** 0x6111 (USA), 0x38D0 (EUR), 0x6113 (GER)
 
-**Checksum:** 0x9EEE (USA), 0x272F (EUR), 0x9EEC (GER)
+**Checksum:** 0x9EEE (USA), 0xC72F (EUR), 0x9EEC (GER)
