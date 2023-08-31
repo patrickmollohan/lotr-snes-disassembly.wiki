@@ -1,4 +1,4 @@
-## J.R.R. Tolkien's The Lord of the Rings: Volume 1
+**Title:** J.R.R. Tolkien's The Lord of the Rings: Volume 1
 
 **Release Dates:** October 1994 (USA); May 23, 1995 (EUR)
 
@@ -42,12 +42,12 @@
 
 **RAM Size:** 0x00
 
-**Country:** 0x01 (USA), 0x02 (EUR)
+**Country:** 0x01 (USA), 0x02 (EUR), 0x09 (GER)
 
 **Developer ID:** 0x71
 
 **ROM Version:** 0x00
 
-**Checksum Complement:** 0x6111 (USA)
+**Checksum Complement:** 0x6111 (USA), 0x38D0 (EUR), 0x6113 (GER)
 
-**Checksum:** 0x9EEE (USA)
+**Checksum:** 0x9EEE (USA), 0x272F (EUR), 0x9EEC (GER)
