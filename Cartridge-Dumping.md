@@ -1,4 +1,3 @@
-# Cartridge Dumping
 This is a basic tutorial on cartridge dumping using the [INLretro Dumper-Programmer](https://www.infiniteneslives.com/inlretro.php) by Infinite NES Lives.
 
 As each cartridge dumper is different, this isn't a definitive tutorial by any means, but you may be able to adapt this information for your own dumper, and I will certainly add new sections to this document as I acquire new dumpers. Since most cartridge dumpers use a Command Line Interface (CLI), I will assume the reader has a working knowledge of the command prompt/terminal.
