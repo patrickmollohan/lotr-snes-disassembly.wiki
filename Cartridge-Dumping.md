@@ -11,7 +11,19 @@ As each cartridge dumper is different, this isn't a definitive tutorial by any m
 ### Dumping the Cart
 1. With the INLretro unplugged, plug the cartridge into the "SNES/SFC Cartridge" slot, being sure that the cartridge is facing the correct way, with the label facing fowards. Plug the INLretro into your computer via USB.
 2. Open a terminal from the "INL-retro-progdump-master/host" directory.
-3. Run the following command: `./inlretro -s ./scripts/inlretro2.lua -c SNES -z 8 -d "./J.R.R. Tolkien's The Lord of the Rings - Volume 1.sfc"`
+3. Run the following command:
 
-   If the command ran successfully, you should now have a file called "J.R.R. Tolkien's The Lord of the Rings - Volume 1.sfc" in the "INL-retro-progdump-master/host" folder.
+    `./inlretro -s ./scripts/inlretro2.lua -c SNES -z 8 -d "./J.R.R. Tolkien's The Lord of the Rings - Volume 1.sfc"`
+
+   If the command ran successfully, you should now have a file called "J.R.R. Tolkien's The Lord of the Rings - Volume 1.sfc" in the "INL-retro-progdump-master/host" folder. A breakdown of the command:
+
+   `./inlretro` The filepath of the INLretro software executable.
+
+   `-s ./scripts/inlretro2.lua` Use the "inlretro2.lua" script for dumping the cartridge.
+
+   `-c SNES` The cartridge is a SNES cartridge.
+
+   `-z 8` The size of the ROM is 8 megabits (1 megabyte).
+
+   `-d "./J.R.R. Tolkien's The Lord of the Rings - Volume 1.sfc"` The filepath of the ROM to be dumped.
 4. Verify the CRC32 or SHA-1 file hashes match what is in the "ROM Info" table provided in the main "README.md" of this project. Most SNES emulators, such as Snes9x, will have a way to view the ROM information and should show either or both hashes. If the hash matches, congratulations on a successful dump! If it doesn't match, try cleaning the cartridge edge connector with isopropyl alcohol (as high a percentage as you can buy) and q-tips. **Do not** blow on the cartridge, as that will only lead to further corrosion. Once cleaned and dried, try steps 1-4 again.
