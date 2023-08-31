@@ -8,7 +8,7 @@ As each cartridge dumper is different, this isn't a definitive tutorial by any m
 2. If you're using Windows, plug the INLretro into a USB port and head to the "WindowsDriverPackage" folder. Run the program labelled "InstallDriver.exe" to install the required driver. Once finished, go back to the "INL-retro-progdump-master" folder.
 
    If you're using Linux or macOS, you'll need to compile the inlretro executable. Open a terminal from the "INL-retro-progdump-master/host" directory and run `make`. After a few moments, the inlretro executable should appear.
-### Dumping the Cart
+### Dumping the Cartridge
 1. With the INLretro unplugged, plug the cartridge into the "SNES/SFC Cartridge" slot, being sure that the cartridge is facing the correct way, with the label facing fowards. Plug the INLretro into your computer via USB.
 2. Open a terminal from the "INL-retro-progdump-master/host" directory.
 3. Run the following command:
