@@ -48,12 +48,25 @@
 * Standard controls, SNES mouse mode using analog stick + buttons, SNES mouse mode using touch screen as trackpad
 * 8-player support (LAN/WAN) via WiFi
 * 8-player support via Bluetooth
+* Achievements, maybe using the [RetroAchievements API](https://retroachievements.org/docs/api)
 ### Possible Issues
 * Are there even eight people who still own a Wii U?
 
 # Possible Ports
 ## Sony PlayStation Portable (PSP) / Sony PlayStation Vita
 Would be fun, but would either bring anything unique to the game?
+
+## Sega Mega CD / Sega Saturn
+It would be neat to add CD-quality music or FMVs to the Mega Drive port.
+
+## Sega Nomad
+Would be the Mega Drive port, but portable. Could be fun, but damn, it looks like a clunky system.
+
+## Nintendo PlayStation
+Would be a neat novelty to bring the game to a prototype console, but might be redundant with the planned MSU-1 support.
+
+## Evercade
+It would be possible to compile a native Linux binary for the Evercade. Not sold on this one just yet.
 
 ## Nintendo Switch
 The Switch could bring a lot of features and functionalities listed above, but eh...seems like a very obvious (read: dull) system to port it to. Just not very enthusiastic about it.
