@@ -13,4 +13,4 @@
 | Frodo starts with 1892 health | 81A2FA:92<br />81A2FB:18 | B4CE-C460<br />F6CE-C4A0 | Gaining more than 9999 HP results in an overflow, causing Frodo to die in one hit |
 | Noclip | 80E643:11 | FF30-CDAF | Only disables collisions with walls; doesn't affect objects |
 
-<div id="note-1" title="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X"</div>
+<div id="note-1" title="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X"</div>
