@@ -10,4 +10,8 @@
 [WRAM](./WRAM)
 
 ## Goals
+[Bugfixes](./Bugfixes)
+[Enhancements](./Enhancements)
+[Mods](./Mods)
+[Optimisations](./Optimisations)
 [Ports](./Ports)
