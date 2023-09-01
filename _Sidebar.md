@@ -1,21 +1,21 @@
 [![Home](https://github.com/patrickmollohan/lotr-snes-disassembly/assets/14967142/f925750d-2583-4da3-9913-dea22b43d878)](./)
 ## Getting Started
-[Game Info](./Game-Info)
+* [Game Info](./Game-Info)
 
-[Cartridge Dumping](./Cartridge-Dumping)
+* [Cartridge Dumping](./Cartridge-Dumping)
 
-[Links](./Links)
+* [Links](./Links)
 
 ## Notes
-[WRAM](./WRAM)
+* [WRAM](./WRAM)
 
 ## Goals
-[Bugfixes](./Bugfixes)
+* [Bugfixes](./Bugfixes)
 
-[Enhancements](./Enhancements)
+* [Enhancements](./Enhancements)
 
-[Mods](./Mods)
+* [Mods](./Mods)
 
-[Optimisations](./Optimisations)
+* [Optimisations](./Optimisations)
 
-[Ports](./Ports)
+* [Ports](./Ports)
