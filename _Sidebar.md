@@ -5,6 +5,7 @@
 * [Links](./Links)
 
 ## Notes
+* [Cheats](./Cheats)
 * [WRAM](./WRAM)
 
 ## Goals
