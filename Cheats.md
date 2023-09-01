@@ -6,7 +6,7 @@
 | Character 1 max health = 9999 | 7E0236:99<br />7E0237:99 | BBD7-B286<br />BBD7-B2E6 |  |
 | Character 2 experience = 9999 | 7E0248:99<br />7E0249:99 | BBD0-B376<br />BBD0-B356 |  |
 | Character 2 health = 9999 | 7E0226:99<br />7E0227:99 | BBD4-B286<br />BBD4-B2E6 |  |
-| Character 2 max health = 9999 | 7E0238:99<br />7E0239:99 | BBD7-B376<br />BBD7-B356 |  |
+| Character 2 max health = 9999 | 7E0238:99<br />7E0239:99 | BBD7-B376<br /><br />BBD7-B356 |  |
 | Disable all horizontal collisions | 80E0C7:80 | 6D3A-4FAD | You must disable this in order to interact with objects such as doors. Credits to ClAndrew |
 | Disable all vertical collisions | 80E134:80 | 6D37-1FDD | You must disable this in order to interact with objects such as doors. Credits to ClAndrew |
 | Fix Moria passwords | 81A35C:0C<br />81A390:0C<br />81CBF1:0C | DAC9-37D0<br />DACB-3DD0<br />DAAE-3D01 | Fix for Moria password bug. Credits to ClAndrew |
