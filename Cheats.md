@@ -9,7 +9,7 @@
 
 
 ## Characters
-### Frodo
+### Frodo Baggins
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
 | Health is always 9999 | 7E0224<br />7E0225 | 99<br />99 | BBD4-B276<br />BBD4-B256 | 7E022499<br />7E022599 |
@@ -17,7 +17,7 @@
 | Experience is always 9999 | 7E0246<br />7E0247 | 99<br />99 | BBD0-B286<br />BBD0-B2E6 | 7E024699<br />7E024799 |
 | Start with 1892 health <sup>\[[5](#note-5)\]</sup> | 81A2FA<br />81A2FB | 92<br />18 | B4CE-C460<br />F6CE-C4A0 | 81A2FA92<br />81A2FB18 |
 
-### Pippin
+### Pippin Took
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
 | Health is always 9999 | 7E0226<br />7E0227 | 99<br />99 | BBD4-B286<br />BBD4-B2E6 | 7E022699<br />7E022799 |
@@ -30,6 +30,22 @@
 | Health is always 9999 | 7E0228<br />7E0229 | 99<br />99 | BBD4-B376<br />BBD4-B356 | 7E022899<br />7E022999 |
 | Max health is always 9999 | 7E023A<br />7E023B | 99<br />99 | BBD7-B386<br />BBD7-B3E6 | 7E023A99<br />7E023B99 |
 | Experience is always 9999 | 7E024A<br />7E024B | 99<br />99 | BBD0-B386<br />BBD0-B3E6 | 7E024A99<br />7E024B99 |
+
+### Aragorn
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+| Health is always 9999 | 7E022A<br />7E022B | 99<br />99 | BBD4-B386<br />BBD4-B3E6 | 7E022A99<br />7E022B99 |
+| Max health is always 9999 | 7E023C<br />7E023D | 99<br />99 | BBD7-BE76<br />BBD7-BE56 | 7E023C99<br />7E023D99 |
+| Experience is always 9999 | 7E024C<br />7E024D | 99<br />99 | BBD0-BE76<br />BBD0-BE56 | 7E024C99<br />7E024D99 |
+
+### Gimli
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+| Health is always 9999 | 7E022C<br />7E022D | 99<br />99 | BBD4-BE76<br />BBD4-BE56 | 7E022C99<br />7E022D99 |
+| Max health is always 9999 | 7E023E<br />7E023F | 99<br />99 | BBD7-BE86<br />BBD7-BEE6 | 7E023E99<br />7E023F99 |
+| Experience is always 9999 | 7E024E<br />7E024F | 99<br />99 | BBD0-BE86<br />BBD0-BEE6 | 7E024E99<br />7E024F99 |
+
+## Inventory
 
 <div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
 <div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to ClAndrew.</div>
