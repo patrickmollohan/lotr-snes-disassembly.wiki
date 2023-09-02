@@ -5,7 +5,8 @@
 | Disable all horizontal collisions <sup>\[[2](#note-2)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
 | Disable all vertical collisions <sup>\[[2](#note-2)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
 | Disable wall collisions only <sup>\[[3](#note-3)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
-| Fix Moria passwords <sup>\[[4](#note-4)\]</sup> | 81A35C<br />81A390<br />81CBF1 | 0C<br />0C<br />0C | DAC9-37D0<br />DACB-3DD0<br />DAAE-3D01 | 81A35C0C<br />81A3900C<br />81CBF10C |
+| Enable faster loading <sup>\[[4](#note-4)\]</sup> | 80852C | 01 | DF64-17DF | 80852C01 |
+| Fix Moria passwords <sup>\[[5](#note-5)\]</sup> | 81A35C<br />81A390<br />81CBF1 | 0C<br />0C<br />0C | DAC9-37D0<br />DACB-3DD0<br />DAAE-3D01 | 81A35C0C<br />81A3900C<br />81CBF10C |
 
 
 ## Characters
@@ -29,7 +30,7 @@
 | Health is always 9999 | 7E0224<br />7E0225 | 99<br />99 | BBD4-B276<br />BBD4-B256 | 7E022499<br />7E022599 |
 | Max health is always 9999 | 7E0236<br />7E0237 | 99<br />99 | BBD7-B286<br />BBD7-B2E6 | 7E023699<br />7E023799 |
 | Experience is always 9999 | 7E0246<br />7E0247 | 99<br />99 | BBD0-B286<br />BBD0-B2E6 | 7E024699<br />7E024799 |
-| Start with 1892 health <sup>\[[5](#note-5)\]</sup> | 81A2FA<br />81A2FB | 92<br />18 | B4CE-C460<br />F6CE-C4A0 | 81A2FA92<br />81A2FB18 |
+| Start with 1892 health <sup>\[[6](#note-6)\]</sup> | 81A2FA<br />81A2FB | 92<br />18 | B4CE-C460<br />F6CE-C4A0 | 81A2FA92<br />81A2FB18 |
 
 ### Pippin Took
 | Description | Address | Value | Game Genie | Pro Action Replay |
@@ -73,5 +74,6 @@
 <div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
 <div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to ClAndrew.</div>
 <div id="note-3" name="note-3">3. Only disables collisions with walls; doesn't affect objects.</div>
-<div id="note-4" name="note-4">4. Fix for Moria password bug. Credits to ClAndrew.</div>
-<div id="note-5" name="note-5">5. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
+<div id="note-4" name="note-4">4. Enables FastROM; may not work with original, unmodified cartridges on real hardware.</div>
+<div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to ClAndrew.</div>
+<div id="note-6" name="note-6">6. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
