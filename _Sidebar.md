@@ -49,4 +49,25 @@
 </details>
 <details>
   <summary><a href="./Ports">Ports</a></summary>
+  <ul>
+    <a href="./Ports#planned-ports">Planned Ports</a>
+    <ul>
+      <a href="./Ports#sega-mega-drive">Sega Mega Drive</a><br />
+      <a href="./Ports#nintendo-3ds">Nintendo 3DS</a><br />
+      <a href="./Ports#nintendo-gamecube">Nintendo GameCube</a><br />
+      <a href="./Ports#nintendo-gameboy-advance">Nintendo GameBoy Advance</a><br />
+      <a href="./Ports#nintendo-wii-u">Nintendo Wii U</a>
+    </ul>
+  </ul>
+  <ul>
+    <a href="./Ports#possible-ports">Possible Ports</a>
+    <ul>
+      <a href="./Ports#sony-playstation-portable-psp--sony-playstation-vita">Sony PlayStation Portable (PSP) / Sony PlayStation Vita</a><br />
+      <a href="./Ports#sega-mega-cd--sega-saturn">Sega Mega CD / Sega Saturn</a><br />
+      <a href="./Ports#sega-nomad">Sega Nomad</a><br />
+      <a href="./Ports#nintendo-playstation">Nintendo PlayStation</a><br />
+      <a href="./Ports#evercade">Evercade</a><br />
+      <a href="./Ports#nintendo-switch">Nintendo Switch</a>
+    </ul>
+  </ul>
 </details>
