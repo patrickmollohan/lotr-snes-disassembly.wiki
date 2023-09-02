@@ -9,6 +9,20 @@
 
 
 ## Characters
+### Samwise Gamgee
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+| Health is always 9999 | 7E0220<br />7E0221 | 99<br />99 | BBD4-BA76<br />BBD4-BA56 | 7E022099<br />7E022199 |
+| Max health is always 9999 | 7E0232<br />7E0233 | 99<br />99 | BBD7-BA86<br />BBD7-BAE6 | 7E023299<br />7E023399 |
+| Experience is always 9999 | 7E0242<br />7E0243 | 99<br />99 | BBD0-BA86<br />BBD0-BAE6 | 7E024299<br />7E024399 |
+
+### Merry Brandybuck
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+| Health is always 9999 | 7E0222<br />7E0223 | 99<br />99 | BBD4-BA86<br />BBD4-BAE6 | 7E022299<br />7E022399 |
+| Max health is always 9999 | 7E0234<br />7E0235 | 99<br />99 | BBD7-B276<br />BBD7-B256 | 7E023499<br />7E023599 |
+| Experience is always 9999 | 7E0244<br />7E0245 | 99<br />99 | BBD0-B276<br />BBD0-B256 | 7E024499<br />7E024599 |
+
 ### Frodo Baggins
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
@@ -45,8 +59,17 @@
 | Max health is always 9999 | 7E023E<br />7E023F | 99<br />99 | BBD7-BE86<br />BBD7-BEE6 | 7E023E99<br />7E023F99 |
 | Experience is always 9999 | 7E024E<br />7E024F | 99<br />99 | BBD0-BE86<br />BBD0-BEE6 | 7E024E99<br />7E024F99 |
 
-## Inventory
+### Gandalf
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+| Health is always 9999 | 7E022E<br />7E022F | 99<br />99 | BBD4-BE86<br />BBD4-BEE6 | 7E022E99<br />7E022F99 |
+| Max health is always 9999 | 7E0240<br />7E0241 | 99<br />99 | BBD0-BA76<br />BBD0-BA56 | 7E024099<br />7E024199 |
+| Experience is always 9999 | 7E0250<br />7E0251 | 99<br />99 | BBD9-BA76<br />BBD9-BA56 | 7E025099<br />7E025199 |
 
+## Inventory
+| Description | Address | Value | Game Genie | Pro Action Replay |
+|:------------|:-------:|:-----:|:----------:|:-----------------:|
+||||||
 <div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
 <div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to ClAndrew.</div>
 <div id="note-3" name="note-3">3. Only disables collisions with walls; doesn't affect objects.</div>
