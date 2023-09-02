@@ -99,4 +99,4 @@
 <div id="note-6" name="note-6">6. LVL, STR, and/or DEF may not be 99, but will be as high as they can be without an overflow.</div>
 <div id="note-7" name="note-7">7. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
 <div id="note-8" name="note-8">8. Enabling any of the item unlock codes will result in skipping their respective quest lines.</div>
-<div id="note-9" name="note-9">9. The Gold Pieces items are cosmetic only and do not affect your actual gold count.</div>
+<div id="note-9" name="note-9">9. The Gold Piece(s) items are cosmetic only and do not affect your actual gold count.</div>
