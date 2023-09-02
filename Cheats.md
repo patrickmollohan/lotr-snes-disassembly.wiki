@@ -78,18 +78,18 @@
 ## Inventory
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Unlocks the following item(s):<ul><li>Tomb Key</li><li>Moria Key</li><li>Red Gateway Gem</li><li>Elvish Book</li><li>Magic Rock</li><li>Bottle</li><li>Lost Amulet</li><li>Maggot Note</li></ul> | 7E02AA | FF | EEDC-B386 | 7E02AAFF |
-| Unlocks the following item(s):<ul><li>Scroll of Floi</li></ul> | 7E02AB | FF | EEDC-B3E6 | 7E02ABFF |
-| Unlocks the following item(s):<ul><li>Gate Key</li><li>Moria Key</li><li>Yellow Gateway Gem</li><li>Book of the Ages</li><li>Gold Piece</li><li>Jug of Honey</li><li>Lost Amulet</li><li>Old Willow Note</li></ul> | 7E02AC | FF | EEDC-BE76 | 7E02ACFF |
-| Unlocks the following item(s):<ul><li>Scroll of Oin</li></ul> | 7E02AD | FF | EEDC-BE56 | 7E02ADFF |
-| Unlocks the following item(s):<ul><li>Tomb Key</li><li>Moria Key</li><li>Gateway Keystone</li><li>Book of Marzarbul</li><li>Gold Pieces</li><li>Eye Glasses</li><li>Lost Amulet</li><li>Note from Gandalf</li></ul> | 7E02AE | FF | EEDC-BE86 | 7E02AEFF |
-| Unlocks the following item(s):<ul><li>Color Scroll</li></ul> | 7E02AF | FF | EEDC-BEE6 | 7E02AFFF |
-| Unlocks the following item(s):<ul><li>Tomb Key</li><li>Moria Key</li><li>Green Gateway Gem</li><li>Bilbo Diary</li><li>Gold Pieces</li><li>Healing Moss</li><li>Letter to Elrond</li></ul> | 7E02B0 | FF | EED8-BA76 | 7E02B0FF |
-| Unlocks the following item(s):<ul><li>Keystone Scroll</li></ul> | 7E02B1 | FF | EED8-BA56 | 7E02B1FF |
-| Unlocks the following item(s):<ul><li>Tomb Key</li><li>Boat Oar</li><li>Purple Gateway Gem</li><li>Jeweled Ring</li><li>Gold Pieces</li><li>Athelas Major</li><li>Lost Amulet</li><li>Horn of Boromir</li></ul> | 7E02B2 | FF | EED8-BA86 | 7E02B2FF |
-| Unlocks the following item(s):<ul><li>Long Bow</li></ul> | 7E02B3 | FF | EED8-BAE6 | 7E02B3FF |
-| Unlocks the following item(s):<ul><li>Key to Bree</li><li>Healing Mushroom</li><li>Violet Gateway Gem</li><li>The Ring</li><li>Athelas Minor</li><li>Healing Fruit</li><li>Lost Amulet</li><li>Magic Fern</li></ul> | 7E02B4 | FF | EED8-B276 | 7E02B4FF |
-| Unlocks the following item(s):<ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Tomb Key</li><li>Moria Key</li><li>Red Gateway Gem</li><li>Elvish Book</li><li>Magic Rock</li><li>Bottle</li><li>Lost Amulet</li><li>Maggot Note</li></ul> | 7E02AA | FF | EEDC-B386 | 7E02AAFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Scroll of Floi</li></ul> | 7E02AB | FF | EEDC-B3E6 | 7E02ABFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Gate Key</li><li>Moria Key</li><li>Yellow Gateway Gem</li><li>Book of the Ages</li><li>Gold Piece <sup>\[[9](#note-9)\]</sup></li><li>Jug of Honey</li><li>Lost Amulet</li><li>Old Willow Note</li></ul> | 7E02AC | FF | EEDC-BE76 | 7E02ACFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Scroll of Oin</li></ul> | 7E02AD | FF | EEDC-BE56 | 7E02ADFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Tomb Key</li><li>Moria Key</li><li>Gateway Keystone</li><li>Book of Marzarbul</li><li>Gold Pieces <sup>\[[9](#note-9)\]</sup></li><li>Eye Glasses</li><li>Lost Amulet</li><li>Note from Gandalf</li></ul> | 7E02AE | FF | EEDC-BE86 | 7E02AEFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Color Scroll</li></ul> | 7E02AF | FF | EEDC-BEE6 | 7E02AFFF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Tomb Key</li><li>Moria Key</li><li>Green Gateway Gem</li><li>Bilbo Diary</li><li>Gold Pieces <sup>\[[9](#note-9)\]</sup></li><li>Healing Moss</li><li>Lost Amulet</li><li>Letter to Elrond</li></ul> | 7E02B0 | FF | EED8-BA76 | 7E02B0FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Keystone Scroll</li></ul> | 7E02B1 | FF | EED8-BA56 | 7E02B1FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Tomb Key</li><li>Boat Oar</li><li>Purple Gateway Gem</li><li>Jeweled Ring</li><li>Gold Pieces <sup>\[[9](#note-9)\]</sup></li><li>Athelas Major</li><li>Lost Amulet</li><li>Horn of Boromir</li></ul> | 7E02B2 | FF | EED8-BA86 | 7E02B2FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Long Bow</li></ul> | 7E02B3 | FF | EED8-BAE6 | 7E02B3FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Key to Bree</li><li>Healing Mushroom</li><li>Violet Gateway Gem</li><li>The Ring</li><li>Athelas Minor</li><li>Healing Fruit</li><li>Lost Amulet</li><li>Magic Fern</li></ul> | 7E02B4 | FF | EED8-B276 | 7E02B4FF |
+| Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
 
 <div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
 <div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to ClAndrew.</div>
@@ -98,3 +98,5 @@
 <div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to ClAndrew.</div>
 <div id="note-6" name="note-6">6. LVL, STR, and/or DEF may not be 99, but will be as high as they can be without an overflow.</div>
 <div id="note-7" name="note-7">7. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
+<div id="note-8" name="note-8">8. Enabling any of the item unlock codes will result in skipping their respective quest lines.</div>
+<div id="note-9" name="note-9">9. The Gold Pieces items are cosmetic only and do not affect your actual gold count.</div>
