@@ -26,6 +26,21 @@
 ## Notes
 <details>
   <summary><a href="./Cheats">Cheats</a></summary>
+  <ul>
+    <a href="./Cheats#general">General</a><br />
+    <a href="./Cheats#characters">Characters</a>
+    <ul>
+      <a href="./Cheats#samwise-gamgee">Samwise Gamgee</a><br />
+      <a href="./Cheats#merry-brandybuck">Merry Brandybuck</a><br />
+      <a href="./Cheats#frodo-baggins">Frodo Baggins</a><br />
+      <a href="./Cheats#pippin-took">Pippin Took</a><br />
+      <a href="./Cheats#legolas">Legolas</a><br />
+      <a href="./Cheats#aragorn">Aragorn</a><br />
+      <a href="./Cheats#gimli">Gimli</a><br />
+      <a href="./Cheats#gandalf">Gandalf</a>
+    </ul>
+    <a href="./Cheats#inventory">Inventory</a>
+  </ul>
 </details>
 <details>
   <summary><a href="./WRAM">WRAM</a></summary>
