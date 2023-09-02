@@ -9,7 +9,6 @@
     <a href="./Game-Info#rom-checksums-headerless">ROM Checksums (Headerless)</a>
   </ul>
 </details>
-
 <details>
   <summary><a href="./Cartridge-Dumping">Cartridge Dumping</a></summary>
   <ul>
@@ -20,18 +19,34 @@
     </ul>
   </ul>
 </details>
-
 <details>
   <summary><a href="./Links">Links</a></summary>
 </details>
 
 ## Notes
-* [Cheats](./Cheats)
-* [WRAM](./WRAM)
+<details>
+  <summary><a href="./Cheats">Cheats</a></summary>
+</details>
+<details>
+  <summary><a href="./WRAM">WRAM</a></summary>
+  <ul>
+    <a href="./WRAM#wram-table">WRAM Table</a>
+  </ul>
+</details>
 
 ## Goals
-* [Bugfixes](./Bugfixes)
-* [Enhancements](./Enhancements)
-* [Mods](./Mods)
-* [Optimisations](./Optimisations)
-* [Ports](./Ports)
+<details>
+  <summary><a href="./Bugfixes">Bugfixes</a></summary>
+</details>
+<details>
+  <summary><a href="./Enhancements">Enhancements</a></summary>
+</details>
+<details>
+  <summary><a href="./Mods">Mods</a></summary>
+</details>
+<details>
+  <summary><a href="./Optimisations">Optimisations</a></summary>
+</details>
+<details>
+  <summary><a href="./Ports">Ports</a></summary>
+</details>
