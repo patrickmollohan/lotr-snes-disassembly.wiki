@@ -19,4 +19,4 @@ STA.W $420D                          ; [80852D] [8D0D42  ] Set access cycle spee
 ```
 FastROM is now enabled! You can view the difference this single flipped bit makes by watching [this YouTube video](https://www.youtube.com/watch?v=kjgfWV4YMwo) where I demonstrate the faster loading times.
 
-The download link for the ROM patches can be found above. If you don't wish to use ROM patches, I've also turned it into [Game Genie and Pro Action Replay codes](../Cheats#fastrom), though they probably will only be useful for emulation; I doubt the codes will do anything useful on real hardware with original, unmodified cartridges.
+The download link for the ROM patches can be found above. If you don't wish to use ROM patches, I've also turned it into [Game Genie and Pro Action Replay codes](./Cheats#fastrom), though they probably will only be useful for emulation; I doubt the codes will do anything useful on real hardware with original, unmodified cartridges.
