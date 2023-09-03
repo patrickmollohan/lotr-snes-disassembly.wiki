@@ -55,6 +55,9 @@
 </details>
 <details>
   <summary><a href="./Enhancements">Enhancements</a></summary>
+  <ul>
+    <a href="./Enhancements#enable-fastrom">Enable FastROM</a>
+  </ul>
 </details>
 <details>
   <summary><a href="./Mods">Mods</a></summary>
