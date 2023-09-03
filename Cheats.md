@@ -92,10 +92,10 @@
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
 
 <div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
-<div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to [ClAndrew](https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/).</div>
+<div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to <a href="https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/">ClAndrew</a>.</div>
 <div id="note-3" name="note-3">3. Only disables collisions with walls; doesn't affect objects.</div>
 <div id="note-4" name="note-4">4. Enables FastROM; may not work with original, unmodified cartridges on real hardware.</div>
-<div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to [ClAndrew](https://cml-a.com/content/2021/04/06/lord-of-the-rings-snes-bugfix/).</div>
+<div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to <a href="https://cml-a.com/content/2021/04/06/lord-of-the-rings-snes-bugfix/">ClAndrew</a>.</div>
 <div id="note-6" name="note-6">6. LVL, STR, and/or DEF may not be 99, but will be as high as they can be without an overflow.</div>
 <div id="note-7" name="note-7">7. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
 <div id="note-8" name="note-8">8. Enabling any of the item unlock codes will result in skipping their respective quest lines.</div>
