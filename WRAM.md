@@ -53,6 +53,7 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $027C<br />$027D | ARAGORN_ARMOR_L<br />ARAGORN_ARMOR_H | Character Stats |  |  | Stores Aragorn's armor |
 | $027E<br />$027F | GIMLI_ARMOR_L<br />GIMLI_ARMOR_H | Character Stats |  |  | Stores Gimli's armor |
 | $0280<br />$0281 | GANDALF_ARMOR_L<br />GANDALF_ARMOR_H | Character Stats |  |  | Stores Gandalf's armor |
+| $02AA<br />$02AB<br />$02AC<br />$02AD<br />$02AE<br />$02AF<br />$02B0<br />$02B1<br />$02B2<br />$02B3<br />$02B4<br />$02B5 | INVENTORY_0<br />INVENTORY_1<br />INVENTORY_2<br />INVENTORY_3<br />INVENTORY_4<br />INVENTORY_5<br />INVENTORY_6<br />INVENTORY_7<br />INVENTORY_8<br />INVENTORY_9<br />INVENTORY_10<br />INVENTORY_11 | Inventory |  |  | Stores the currently obtained items |
 | $02C4 | JOY1_D1 | Joypad || $80F70E<br />$80F74A<br />$80F750 | Stores the value from JOY1L ($4218) |
 | $02C5 | JOY_LOOP | Joypad || $80F776 | Stores a loop counter used for joypad/mouse loops |
 | $02C8 | MOUSE_CON | Mouse | $80F702<br />$80F72A | $80F717 | Stores the connection status of the SNES mouse |
