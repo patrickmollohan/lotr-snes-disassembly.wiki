@@ -60,9 +60,6 @@
   <summary><a href="./Mods">Mods</a></summary>
 </details>
 <details>
-  <summary><a href="./Optimisations">Optimisations</a></summary>
-</details>
-<details>
   <summary><a href="./Ports">Ports</a></summary>
   <ul>
     <a href="./Ports#planned-ports">Planned Ports</a>
