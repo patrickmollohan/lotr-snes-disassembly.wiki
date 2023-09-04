@@ -3,78 +3,78 @@
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
 | <div id="fastrom" name="fastrom">Enable faster loading <sup>\[[1](#note-1)\]</sup></div> | 80852C | 01 | DF64-17DF | 80852C01 |
 | All characters are invincible <sup>\[[2](#note-2)\]</sup> | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
-| Always have 9999 gold | 7E0092<br />7E0093 | 99<br />99 | BBDB-FA86<br />BBDB-FAE6 | 7E009299<br />7E009399 |
+| Always have 9999 gold | 7E0092<br>7E0093 | 99<br>99 | BBDB-FA86<br>BBDB-FAE6 | 7E009299<br>7E009399 |
 | Disable all horizontal collisions <sup>\[[3](#note-3)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
 | Disable all vertical collisions <sup>\[[3](#note-3)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
 | Disable wall collisions only <sup>\[[4](#note-4)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
-| Fix Moria passwords <sup>\[[5](#note-5)\]</sup> | 81A35C<br />81A390<br />81CBF1 | 0C<br />0C<br />0C | DAC9-37D0<br />DACB-3DD0<br />DAAE-3D01 | 81A35C0C<br />81A3900C<br />81CBF10C |
+| Fix Moria passwords <sup>\[[5](#note-5)\]</sup> | 81A35C<br>81A390<br>81CBF1 | 0C<br>0C<br>0C | DAC9-37D0<br>DACB-3DD0<br>DAAE-3D01 | 81A35C0C<br>81A3900C<br>81CBF10C |
 
 
 ## Characters
 ### Samwise Gamgee
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E0220<br />7E0221 | 99<br />99 | BBD4-BA76<br />BBD4-BA56 | 7E022099<br />7E022199 |
-| Max health is always 9999 | 7E0232<br />7E0233 | 99<br />99 | BBD7-BA86<br />BBD7-BAE6 | 7E023299<br />7E023399 |
-| Experience is always 9999 | 7E0242<br />7E0243 | 99<br />99 | BBD0-BA86<br />BBD0-BAE6 | 7E024299<br />7E024399 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0252<br />7E0262<br />7E0272 | 83<br />04<br />04 | 67D9-BA86<br />D0D1-BA86<br />D0D5-BA86 | 7E025283<br />7E026204<br />7E027204 |
+| Health is always 9999 | 7E0220<br>7E0221 | 99<br>99 | BBD4-BA76<br>BBD4-BA56 | 7E022099<br>7E022199 |
+| Max health is always 9999 | 7E0232<br>7E0233 | 99<br>99 | BBD7-BA86<br>BBD7-BAE6 | 7E023299<br>7E023399 |
+| Experience is always 9999 | 7E0242<br>7E0243 | 99<br>99 | BBD0-BA86<br>BBD0-BAE6 | 7E024299<br>7E024399 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0252<br>7E0262<br>7E0272 | 83<br>04<br>04 | 67D9-BA86<br>D0D1-BA86<br>D0D5-BA86 | 7E025283<br>7E026204<br>7E027204 |
 
 ### Merry Brandybuck
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E0222<br />7E0223 | 99<br />99 | BBD4-BA86<br />BBD4-BAE6 | 7E022299<br />7E022399 |
-| Max health is always 9999 | 7E0234<br />7E0235 | 99<br />99 | BBD7-B276<br />BBD7-B256 | 7E023499<br />7E023599 |
-| Experience is always 9999 | 7E0244<br />7E0245 | 99<br />99 | BBD0-B276<br />BBD0-B256 | 7E024499<br />7E024599 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0254<br />7E0264<br />7E0274 | 83<br />04<br />04 | 67D9-B276<br />D0D1-B276<br />D0D5-B276 | 7E025483<br />7E026404<br />7E027404 |
+| Health is always 9999 | 7E0222<br>7E0223 | 99<br>99 | BBD4-BA86<br>BBD4-BAE6 | 7E022299<br>7E022399 |
+| Max health is always 9999 | 7E0234<br>7E0235 | 99<br>99 | BBD7-B276<br>BBD7-B256 | 7E023499<br>7E023599 |
+| Experience is always 9999 | 7E0244<br>7E0245 | 99<br>99 | BBD0-B276<br>BBD0-B256 | 7E024499<br>7E024599 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0254<br>7E0264<br>7E0274 | 83<br>04<br>04 | 67D9-B276<br>D0D1-B276<br>D0D5-B276 | 7E025483<br>7E026404<br>7E027404 |
 
 ### Frodo Baggins
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E0224<br />7E0225 | 99<br />99 | BBD4-B276<br />BBD4-B256 | 7E022499<br />7E022599 |
-| Max health is always 9999 | 7E0236<br />7E0237 | 99<br />99 | BBD7-B286<br />BBD7-B2E6 | 7E023699<br />7E023799 |
-| Experience is always 9999 | 7E0246<br />7E0247 | 99<br />99 | BBD0-B286<br />BBD0-B2E6 | 7E024699<br />7E024799 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0256<br />7E0266<br />7E0276 | 67<br />05<br />05 | 15D9-B286<br />D9D1-B286<br />D9D5-B286 | 7E025667<br />7E026605<br />7E027605 |
-| Start with 1892 health <sup>\[[7](#note-7)\]</sup> | 81A2FA<br />81A2FB | 92<br />18 | B4CE-C460<br />F6CE-C4A0 | 81A2FA92<br />81A2FB18 |
+| Health is always 9999 | 7E0224<br>7E0225 | 99<br>99 | BBD4-B276<br>BBD4-B256 | 7E022499<br>7E022599 |
+| Max health is always 9999 | 7E0236<br>7E0237 | 99<br>99 | BBD7-B286<br>BBD7-B2E6 | 7E023699<br>7E023799 |
+| Experience is always 9999 | 7E0246<br>7E0247 | 99<br>99 | BBD0-B286<br>BBD0-B2E6 | 7E024699<br>7E024799 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0256<br>7E0266<br>7E0276 | 67<br>05<br>05 | 15D9-B286<br>D9D1-B286<br>D9D5-B286 | 7E025667<br>7E026605<br>7E027605 |
+| Start with 1892 health <sup>\[[7](#note-7)\]</sup> | 81A2FA<br>81A2FB | 92<br>18 | B4CE-C460<br>F6CE-C4A0 | 81A2FA92<br>81A2FB18 |
 
 ### Pippin Took
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E0226<br />7E0227 | 99<br />99 | BBD4-B286<br />BBD4-B2E6 | 7E022699<br />7E022799 |
-| Max health is always 9999 | 7E0238<br />7E0239 | 99<br />99 | BBD7-B376<br />BBD7-B356 | 7E023899<br />7E023999 |
-| Experience is always 9999 | 7E0248<br />7E0249 | 99<br />99 | BBD0-B376<br />BBD0-B356 | 7E024899<br />7E024999 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0258<br />7E0268<br />7E0278 | 83<br />04<br />04 | 67D9-B376<br />D0D1-B376<br />D0D5-B376 | 7E025883<br />7E026804<br />7E027804 |
+| Health is always 9999 | 7E0226<br>7E0227 | 99<br>99 | BBD4-B286<br>BBD4-B2E6 | 7E022699<br>7E022799 |
+| Max health is always 9999 | 7E0238<br>7E0239 | 99<br>99 | BBD7-B376<br>BBD7-B356 | 7E023899<br>7E023999 |
+| Experience is always 9999 | 7E0248<br>7E0249 | 99<br>99 | BBD0-B376<br>BBD0-B356 | 7E024899<br>7E024999 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0258<br>7E0268<br>7E0278 | 83<br>04<br>04 | 67D9-B376<br>D0D1-B376<br>D0D5-B376 | 7E025883<br>7E026804<br>7E027804 |
 
 ### Legolas
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E0228<br />7E0229 | 99<br />99 | BBD4-B376<br />BBD4-B356 | 7E022899<br />7E022999 |
-| Max health is always 9999 | 7E023A<br />7E023B | 99<br />99 | BBD7-B386<br />BBD7-B3E6 | 7E023A99<br />7E023B99 |
-| Experience is always 9999 | 7E024A<br />7E024B | 99<br />99 | BBD0-B386<br />BBD0-B3E6 | 7E024A99<br />7E024B99 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025A<br />7E026A<br />7E027A | 83<br />00<br />04 | 67D9-B386<br />DDD1-B386<br />D0D5-B386 | 7E025A83<br />7E026A00<br />7E027A04 |
+| Health is always 9999 | 7E0228<br>7E0229 | 99<br>99 | BBD4-B376<br>BBD4-B356 | 7E022899<br>7E022999 |
+| Max health is always 9999 | 7E023A<br>7E023B | 99<br>99 | BBD7-B386<br>BBD7-B3E6 | 7E023A99<br>7E023B99 |
+| Experience is always 9999 | 7E024A<br>7E024B | 99<br>99 | BBD0-B386<br>BBD0-B3E6 | 7E024A99<br>7E024B99 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025A<br>7E026A<br>7E027A | 83<br>00<br>04 | 67D9-B386<br>DDD1-B386<br>D0D5-B386 | 7E025A83<br>7E026A00<br>7E027A04 |
 
 ### Aragorn
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E022A<br />7E022B | 99<br />99 | BBD4-B386<br />BBD4-B3E6 | 7E022A99<br />7E022B99 |
-| Max health is always 9999 | 7E023C<br />7E023D | 99<br />99 | BBD7-BE76<br />BBD7-BE56 | 7E023C99<br />7E023D99 |
-| Experience is always 9999 | 7E024C<br />7E024D | 99<br />99 | BBD0-BE76<br />BBD0-BE56 | 7E024C99<br />7E024D99 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025C<br />7E026C<br />7E027C | 71<br />05<br />04 | 5FD9-BE76<br />D9D1-BE76<br />D0D5-BE76 | 7E025C71<br />7E026C05<br />7E027C04 |
+| Health is always 9999 | 7E022A<br>7E022B | 99<br>99 | BBD4-B386<br>BBD4-B3E6 | 7E022A99<br>7E022B99 |
+| Max health is always 9999 | 7E023C<br>7E023D | 99<br>99 | BBD7-BE76<br>BBD7-BE56 | 7E023C99<br>7E023D99 |
+| Experience is always 9999 | 7E024C<br>7E024D | 99<br>99 | BBD0-BE76<br>BBD0-BE56 | 7E024C99<br>7E024D99 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025C<br>7E026C<br>7E027C | 71<br>05<br>04 | 5FD9-BE76<br>D9D1-BE76<br>D0D5-BE76 | 7E025C71<br>7E026C05<br>7E027C04 |
 
 ### Gimli
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E022C<br />7E022D | 99<br />99 | BBD4-BE76<br />BBD4-BE56 | 7E022C99<br />7E022D99 |
-| Max health is always 9999 | 7E023E<br />7E023F | 99<br />99 | BBD7-BE86<br />BBD7-BEE6 | 7E023E99<br />7E023F99 |
-| Experience is always 9999 | 7E024E<br />7E024F | 99<br />99 | BBD0-BE86<br />BBD0-BEE6 | 7E024E99<br />7E024F99 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025E<br />7E026E<br />7E027E | 83<br />02<br />04 | 67D9-BE86<br />D4D1-BE86<br />D0D5-BE86 | 7E025E83<br />7E026E02<br />7E027E04 |
+| Health is always 9999 | 7E022C<br>7E022D | 99<br>99 | BBD4-BE76<br>BBD4-BE56 | 7E022C99<br>7E022D99 |
+| Max health is always 9999 | 7E023E<br>7E023F | 99<br>99 | BBD7-BE86<br>BBD7-BEE6 | 7E023E99<br>7E023F99 |
+| Experience is always 9999 | 7E024E<br>7E024F | 99<br>99 | BBD0-BE86<br>BBD0-BEE6 | 7E024E99<br>7E024F99 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E025E<br>7E026E<br>7E027E | 83<br>02<br>04 | 67D9-BE86<br>D4D1-BE86<br>D0D5-BE86 | 7E025E83<br>7E026E02<br>7E027E04 |
 
 ### Gandalf
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| Health is always 9999 | 7E022E<br />7E022F | 99<br />99 | BBD4-BE86<br />BBD4-BEE6 | 7E022E99<br />7E022F99 |
-| Max health is always 9999 | 7E0240<br />7E0241 | 99<br />99 | BBD0-BA76<br />BBD0-BA56 | 7E024099<br />7E024199 |
-| Experience is always 9999 | 7E0250<br />7E0251 | 99<br />99 | BBD9-BA76<br />BBD9-BA56 | 7E025099<br />7E025199 |
-| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0260<br />7E0270<br />7E0280 | 83<br />01<br />04 | 67D1-BA76<br />DFD5-BA76<br />D0D6-BA76 | 7E026083<br />7E027001<br />7E028004 |
+| Health is always 9999 | 7E022E<br>7E022F | 99<br>99 | BBD4-BE86<br>BBD4-BEE6 | 7E022E99<br>7E022F99 |
+| Max health is always 9999 | 7E0240<br>7E0241 | 99<br>99 | BBD0-BA76<br>BBD0-BA56 | 7E024099<br>7E024199 |
+| Experience is always 9999 | 7E0250<br>7E0251 | 99<br>99 | BBD9-BA76<br>BBD9-BA56 | 7E025099<br>7E025199 |
+| Level and gear maxed out <sup>\[[6](#note-6)\]</sup> | 7E0260<br>7E0270<br>7E0280 | 83<br>01<br>04 | 67D1-BA76<br>DFD5-BA76<br>D0D6-BA76 | 7E026083<br>7E027001<br>7E028004 |
 
 ## Inventory
 | Description | Address | Value | Game Genie | Pro Action Replay |
