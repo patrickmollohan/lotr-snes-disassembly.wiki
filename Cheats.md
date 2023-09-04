@@ -2,8 +2,8 @@
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
 | <div id="fastrom" name="fastrom">Enable faster loading <sup>\[[1](#note-1)\]</sup></div> | 80852C | 01 | DF64-17DF | 80852C01 |
-| All characters are invincible <sup>\[[2](#note-2)\]</sup> | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
-| Always have 9999 gold | 7E0092<br>7E0093 | 99<br>99 | BBDB-FA86<br>BBDB-FAE6 | 7E009299<br>7E009399 |
+| All characters are invincible | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
+| Always have 9999 gold <sup>\[[2](#note-2)\]</sup> | 7E0092<br>7E0093 | 99<br>99 | BBDB-FA86<br>BBDB-FAE6 | 7E009299<br>7E009399 |
 | Disable all horizontal collisions <sup>\[[3](#note-3)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
 | Disable all vertical collisions <sup>\[[3](#note-3)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
 | Disable wall collisions only <sup>\[[4](#note-4)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
@@ -93,7 +93,7 @@
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
 
 <div id="note-1" name="note-1">1. Enables FastROM; may not work with original, unmodified cartridges on real hardware.</div>
-<div id="note-2" name="note-2">2. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
+<div id="note-2" name="note-2">2. The Gold Piece(s) items found in the inventory screen do not reflect the amount of gold you have.</div>
 <div id="note-3" name="note-3">3. You must disable this in order to interact with objects such as doors. Enemies and other NPCs can also move through colliders. Credits to <a href="https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/">ClAndrew</a>.</div>
 <div id="note-4" name="note-4">4. Only disables collisions with walls; doesn't affect objects. Enemies and other NPCs can also move through colliders.</div>
 <div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to <a href="https://cml-a.com/content/2021/04/06/lord-of-the-rings-snes-bugfix/">ClAndrew</a>.</div>
