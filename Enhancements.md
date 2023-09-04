@@ -9,8 +9,8 @@ There is evidence the game was originally supposed to be FastROM, but was change
 
 Here is the section of code responsible for selecting SlowROM/FastROM:
 ```
-LDA.B #$00                           ; [80852B] [A900    ] Access cycle speed: #$00 = SlowROM (2.68 MHz), #$01 = FastROM (3.58 MHz)
-STA.W $420D                          ; [80852D] [8D0D42  ] Set access cycle speed to SlowROM 
+LDA.B #$00           ; [80852B] [A900    ] Access cycle speed: #$00 = SlowROM (2.68 MHz), #$01 = FastROM (3.58 MHz)
+STA.W $420D          ; [80852D] [8D0D42  ] Set access cycle speed to SlowROM 
 ```
 Value #$00 is loaded into the accumulator and is then stored into register $420D. By changing the code to
 ```
