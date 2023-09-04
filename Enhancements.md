@@ -14,8 +14,8 @@ STA.W $420D          ; [80852D] [8D0D42  ] Set access cycle speed to SlowROM
 ```
 Value #$00 is loaded into the accumulator and is then stored into register $420D. By changing the code to
 ```
-LDA.B #$01                           ; [80852B] [A901    ] Access cycle speed: #$00 = SlowROM (2.68 MHz), #$01 = FastROM (3.58 MHz)
-STA.W $420D                          ; [80852D] [8D0D42  ] Set access cycle speed to FastROM 
+LDA.B #$01           ; [80852B] [A901    ] Access cycle speed: #$00 = SlowROM (2.68 MHz), #$01 = FastROM (3.58 MHz)
+STA.W $420D          ; [80852D] [8D0D42  ] Set access cycle speed to FastROM 
 ```
 FastROM is now enabled! You can view the difference this single flipped bit makes by watching [this YouTube video](https://www.youtube.com/watch?v=kjgfWV4YMwo) where I demonstrate the faster loading times.
 
