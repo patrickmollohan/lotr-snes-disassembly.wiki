@@ -3,7 +3,7 @@
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
 | <div id="fastrom" name="fastrom">Enable faster loading <sup>\[[1](#note-1)\]</sup></div> | 80852C | 01 | DF64-17DF | 80852C01 |
 | All characters are invincible <sup>\[[2](#note-2)\]</sup> | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
-| Always have 9999 gold | 7E0092<br />7E0092 | 99<br />99 | BBDB-FA86<br />BBDB-FAE6 | 7E009299<br />7E009399 |
+| Always have 9999 gold | 7E0092<br />7E0093 | 99<br />99 | BBDB-FA86<br />BBDB-FAE6 | 7E009299<br />7E009399 |
 | Disable all horizontal collisions <sup>\[[3](#note-3)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
 | Disable all vertical collisions <sup>\[[3](#note-3)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
 | Disable wall collisions only <sup>\[[4](#note-4)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
