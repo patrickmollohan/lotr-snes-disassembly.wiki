@@ -1,11 +1,11 @@
 ## General
 | Description | Address | Value | Game Genie | Pro Action Replay |
 |:------------|:-------:|:-----:|:----------:|:-----------------:|
-| All characters are invincible <sup>\[[1](#note-1)\]</sup> | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
-| Disable all horizontal collisions <sup>\[[2](#note-2)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
-| Disable all vertical collisions <sup>\[[2](#note-2)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
-| Disable wall collisions only <sup>\[[3](#note-3)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
-| <div id="fastrom" name="fastrom">Enable faster loading <sup>\[[4](#note-4)\]</sup></div> | 80852C | 01 | DF64-17DF | 80852C01 |
+| <div id="fastrom" name="fastrom">Enable faster loading <sup>\[[1](#note-1)\]</sup></div> | 80852C | 01 | DF64-17DF | 80852C01 |
+| All characters are invincible <sup>\[[2](#note-2)\]</sup> | 80C2D6 | BD | 82A2-CF6D | 80C2D6BD |
+| Disable all horizontal collisions <sup>\[[3](#note-3)\]</sup> | 80E0C7 | 80 | 6D3A-4FAD | 80E0C780 |
+| Disable all vertical collisions <sup>\[[3](#note-3)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
+| Disable wall collisions only <sup>\[[4](#note-4)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
 | Fix Moria passwords <sup>\[[5](#note-5)\]</sup> | 81A35C<br />81A390<br />81CBF1 | 0C<br />0C<br />0C | DAC9-37D0<br />DACB-3DD0<br />DAAE-3D01 | 81A35C0C<br />81A3900C<br />81CBF10C |
 
 
@@ -91,10 +91,10 @@
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Key to Bree</li><li>Healing Mushroom</li><li>Violet Gateway Gem</li><li>The Ring</li><li>Athelas Minor</li><li>Healing Fruit</li><li>Lost Amulet</li><li>Magic Fern</li></ul> | 7E02B4 | FF | EED8-B276 | 7E02B4FF |
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
 
-<div id="note-1" name="note-1">1. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
-<div id="note-2" name="note-2">2. You must disable this in order to interact with objects such as doors. Credits to <a href="https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/">ClAndrew</a>.</div>
-<div id="note-3" name="note-3">3. Only disables collisions with walls; doesn't affect objects.</div>
-<div id="note-4" name="note-4">4. Enables FastROM; may not work with original, unmodified cartridges on real hardware.</div>
+<div id="note-1" name="note-1">1. Enables FastROM; may not work with original, unmodified cartridges on real hardware.</div>
+<div id="note-2" name="note-2">2. Changes "STA.W $0220,X" to "LDA.W $0220,X".</div>
+<div id="note-3" name="note-3">3. You must disable this in order to interact with objects such as doors. Enemies and other NPCs can also move through colliders. Credits to <a href="https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/">ClAndrew</a>.</div>
+<div id="note-4" name="note-4">4. Only disables collisions with walls; doesn't affect objects. Enemies and other NPCs can also move through colliders.</div>
 <div id="note-5" name="note-5">5. Fix for Moria password bug. Credits to <a href="https://cml-a.com/content/2021/04/06/lord-of-the-rings-snes-bugfix/">ClAndrew</a>.</div>
 <div id="note-6" name="note-6">6. LVL, STR, and/or DEF may not be 99, but will be as high as they can be without an overflow.</div>
 <div id="note-7" name="note-7">7. Gaining more than 9999 HP results in an overflow, causing the character to die in one hit.</div>
