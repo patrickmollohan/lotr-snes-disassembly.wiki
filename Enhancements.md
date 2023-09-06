@@ -3,7 +3,7 @@ In the context of this project, enhancements are defined as mods that improve th
 ## Enable FastROM
 [Download the IPS/BPS patches here!](https://www.romhacking.net/hacks/7944/)
 
-Cartridges on the SNES came with two different speeds of mask ROMs: 200ns (slower, but cheap) and 120ns (faster, but more expensive). Slower ROMs could only be accessed at a frequency of 2.68MHz; however, games using the faster ROM chips could enable FastROM mode by setting the register $420D = 0x01, resulting in a faster 3.58MHz access speed.
+Cartridges on the SNES came with two different speeds of mask ROMs: 200ns (slower, but cheap) and 120ns (faster, but more expensive). Slower ROMs could only be accessed at a frequency of 2.68MHz; however, games using the faster ROM chips could enable FastROM mode by setting the register $420D = #$01, resulting in a faster 3.58MHz access speed.
 
 There is evidence the game was originally supposed to be FastROM, but was changed to SlowROM before the game shipped. First, the ROM header indicates a ROM mapping of 0x30 (LoROM/FastROM) as opposed to 0x20 (LoROM/SlowROM). Second, the game is written in a way that already sets up everything needed to enable and fully take advantage of FastROM, save for the line that sets $420D = #$00. Thankfully, by simply changing that value to #$01, we can re-enable FastROM, which results in about a 10% decrease in loading times.
 
