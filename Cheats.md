@@ -92,7 +92,7 @@
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Key to Bree</li><li>Healing Mushroom</li><li>Violet Gateway Gem</li><li>The Ring</li><li>Athelas Minor</li><li>Healing Fruit</li><li>Lost Amulet</li><li>Magic Fern</li></ul> | 7E02B4 | FF | EED8-B276 | 7E02B4FF |
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
 
-<div id="note-1" name="note-1">1. Enables <a href="../Enhancements#enable-fastrom">FastROM</a>; works on real hardware, but may cause instability over time.</div>
+<div id="note-1" name="note-1">1. Enables <a href="./Enhancements#enable-fastrom">FastROM</a>; works on real hardware, but may cause instability over time.</div>
 <div id="note-2" name="note-2">2. The Gold Piece(s) items found in the inventory screen do not reflect the amount of gold you have.</div>
 <div id="note-3" name="note-3">3. You must disable this in order to interact with objects such as doors. Enemies and other NPCs can also move through colliders. Credits to <a href="https://cml-a.com/content/2022/08/19/lord-of-the-rings-snes-collisions/">ClAndrew</a>.</div>
 <div id="note-4" name="note-4">4. Only disables collisions with walls; doesn't affect objects. Enemies and other NPCs can also move through colliders.</div>
