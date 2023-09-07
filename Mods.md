@@ -10,6 +10,7 @@ Some of the items have really bizarre names. I would like to change:
 * "BILBO DIARY" to "THE RED BOOK"
 * "HORN OF BOROMIR" to "HORN OF GONDOR"
 * "BOTTLE" to "SHIRE JUICE"
+* "MAGIC FERN" to "OLD TOBY"
 
 ## Rename weapons
 * "NAMED SWORD" to "TROLL SWORD"
