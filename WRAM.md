@@ -69,6 +69,7 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $02D6 | JOY1_CON | Joypad || $80F734 | Stores the connection status of joypad 1 |
 | $0374 | DIALOG_PROP | Dialog Box | $80EF67 || Stores the properties of the currently drawn dialog box |
 | $03F3 | BOROMIR_HORN_USES | Inventory |  |  | Stores the number of times the Horn of Boromir was used |
+| $03F5 | STUN_ORCS_TROLLS | Gameplay |  |  | Stores the stun state of orcs and trolls after using the Horn of Boromir |
 | $0407 | CURR_FRAME | Frame Count | $80EF59<br>$80EF6F | $80854D<br>$8086A7 | Stores the frame count |
 | $0465 | JOY1_STATE | Joypad | $80EF62 || Stores the current state of joypad 1 |
 | $128F<br>$1290 | PLAYER_X_L<br>PLAYER_X_H | Position |  |  | Stores the player's current X position |
