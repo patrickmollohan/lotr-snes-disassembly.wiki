@@ -8,7 +8,7 @@
 | Disable all vertical collisions <sup>\[[3](#note-3)\]</sup> | 80E134 | 80 | 6D37-1FDD | 80E13480 |
 | Disable wall collisions only <sup>\[[4](#note-4)\]</sup> | 80E643 | 11 | FF30-CDAF | 80E64311 |
 | Fix Moria passwords <sup>\[[5](#note-5)\]</sup> | 81A35C<br>81A390<br>81CBF1 | 0C<br>0C<br>0C | DAC9-37D0<br>DACB-3DD0<br>DAAE-3D01 | 81A35C0C<br>81A3900C<br>81CBF10C |
-
+| Orcs and trolls permanently stunned | 7E03F5 | 01 | DFDE-2256 | 7E03F501 |
 
 ## Characters
 ### Samwise Gamgee
