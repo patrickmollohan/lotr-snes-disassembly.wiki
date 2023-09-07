@@ -91,6 +91,7 @@
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Long Bow</li></ul> | 7E02B3 | FF | EED8-BAE6 | 7E02B3FF |
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Key to Bree</li><li>Healing Mushroom</li><li>Violet Gateway Gem</li><li>The Ring</li><li>Athelas Minor</li><li>Healing Fruit</li><li>Lost Amulet</li><li>Magic Fern</li></ul> | 7E02B4 | FF | EED8-B276 | 7E02B4FF |
 | Unlock the following item(s): <sup>\[[8](#note-8)\]</sup><ul><li>Orb of Drexle</li></ul> | 7E02B5 | FF | EED8-B256 | 7E02B5FF |
+| Infinite Horn of Boromir uses | 7E03F3 | 00 | DDDE-2AE6 | 7E03F300 |
 
 <div id="note-1" name="note-1">1. Enables <a href="./Enhancements#enable-fastrom">FastROM</a>; works on real hardware, but may cause instability over time.</div>
 <div id="note-2" name="note-2">2. The Gold Piece(s) items found in the inventory screen do not reflect the amount of gold you have.</div>
