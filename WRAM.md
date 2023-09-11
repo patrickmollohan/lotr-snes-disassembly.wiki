@@ -6,6 +6,7 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $0034 | TEMP | General | $80EF72 | $80EF60 | Stores temporary values such as the last frame of a dialog box or total strength/defense |
 | $0092<br>$0093 | GOLD_L<br>GOLD_H | Inventory |  |  | Stores the current gold count |
 | $00C2<br>$00C3 | DIALOG_LINE_L<br>DIALOG_LINE_H | Dialog Box |  |  | Stores the index of the string to be displayed in the dialog box |
+| $021A | SELECTED_CHAR | Character Stats |  |  | Stores the currently selected character on the character stats screen |
 | $0220<br>$0221 | SAM_HP_L<br>SAM_HP_H | Character Stats |  |  | Stores Sam's current health |
 | $0222<br>$0223 | MERRY_HP_L<br>MERRY_HP_H | Character Stats |  |  | Stores Merry's current health |
 | $0224<br>$0225 | FRODO_HP_L<br>FRODO_HP_H | Character Stats |  |  | Stores Frodo's current health |
