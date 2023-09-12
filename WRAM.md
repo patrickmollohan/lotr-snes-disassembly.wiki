@@ -58,20 +58,22 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $0280<br>$0281 | GANDALF_ARMOR_L<br>GANDALF_ARMOR_H | Character Stats |  |  | Stores Gandalf's armor |
 | $02AA<br>$02AB<br>$02AC<br>$02AD<br>$02AE<br>$02AF<br>$02B0<br>$02B1<br>$02B2<br>$02B3<br>$02B4<br>$02B5 | INVENTORY_0<br>INVENTORY_1<br>INVENTORY_2<br>INVENTORY_3<br>INVENTORY_4<br>INVENTORY_5<br>INVENTORY_6<br>INVENTORY_7<br>INVENTORY_8<br>INVENTORY_9<br>INVENTORY_10<br>INVENTORY_11 | Inventory |  |  | Stores the currently obtained items |
 | $02B6<br>$02B7 | CURR_ITEM_L<br>CURR_ITEM_H | Inventory |  |  | Stores the currently equipped item |
-| $02C4 | JOY1_D1 | Joypad || $80F70E<br>$80F74A<br>$80F750 | Stores the value from JOY1L ($4218) |
-| $02C5 | JOY_LOOP | Joypad || $80F776 | Stores a loop counter used for joypad/mouse loops |
+| $02C4 | JOY1_D1 | Joypad |  | $80F70E<br>$80F74A<br>$80F750 | Stores the value from JOY1L ($4218) |
+| $02C5 | JOY_LOOP | Joypad |  | $80F776 | Stores a loop counter used for joypad/mouse loops |
 | $02C8 | MOUSE_CON | Mouse | $80F702<br>$80F72A | $80F717 | Stores the connection status of the SNES mouse |
-| $02CA | MOUSE_Y | Mouse || $80F71D | Stores the Y-direction status of the SNES mouse |
-| $02CC | MOUSE_X | Mouse || $80F71A | Stores the X-direction status of the SNES mouse |
-| $02CE | MOUSE_SPEED | Mouse || $80F78E | Stores the speed status of the SNES mouse |
-| $02D0 | MOUSE_TURBO | Mouse || $80F720 | Stores the button turbo status of the SNES mouse |
-| $02D2 | MOUSE_TRIG | Mouse || $80F723 | Stores the button trigger status of the SNES mouse |
-| $02D4 | MOUSE_PREV | Mouse || $80F726 | Stores the previous switch status of the SNES mouse |
-| $02D6 | JOY1_CON | Joypad || $80F734 | Stores the connection status of joypad 1 |
+| $02CA | MOUSE_Y | Mouse |  | $80F71D | Stores the Y-direction status of the SNES mouse |
+| $02CC | MOUSE_X | Mouse |  | $80F71A | Stores the X-direction status of the SNES mouse |
+| $02CE | MOUSE_SPEED | Mouse |  | $80F78E | Stores the speed status of the SNES mouse |
+| $02D0 | MOUSE_TURBO | Mouse |  | $80F720 | Stores the button turbo status of the SNES mouse |
+| $02D2 | MOUSE_TRIG | Mouse |  | $80F723 | Stores the button trigger status of the SNES mouse |
+| $02D4 | MOUSE_PREV | Mouse |  | $80F726 | Stores the previous switch status of the SNES mouse |
+| $02D6 | JOY1_CON | Joypad |  | $80F734 | Stores the connection status of joypad 1 |
+| $035A<br>$035B | CURR_SELECTED_ITEM | Inventory |  |  | Stores the index of the currently highlighted item in the inventory screen |
+| $035C<br>$035D | PREV_SELECTED_ITEM | Inventory |  |  | Stores the index of the previously highlighted item in the inventory screen |
 | $0374 | DIALOG_PROP | Dialog Box | $80EF67 || Stores the properties of the currently drawn dialog box |
 | $03F3 | BOROMIR_HORN_USES | Inventory |  |  | Stores the number of times the Horn of Boromir was used |
 | $03F5 | STUN_ORCS_TROLLS | Gameplay |  |  | Stores the stun state of orcs and trolls after using the Horn of Boromir |
 | $0407 | CURR_FRAME | Frame Count | $80EF59<br>$80EF6F | $80854D<br>$8086A7 | Stores the frame count |
-| $0465 | JOY1_STATE | Joypad | $80EF62 || Stores the current state of joypad 1 |
+| $0465 | JOY1_STATE | Joypad | $80EF62 |  | Stores the current state of joypad 1 |
 | $128F<br>$1290 | PLAYER_X_L<br>PLAYER_X_H | Position |  |  | Stores the player's current X position |
 | $12B7<br>$12B8 | PLAYER_Y_L<br>PLAYER_Y_H | Position |  |  | Stores the player's current Y position |
