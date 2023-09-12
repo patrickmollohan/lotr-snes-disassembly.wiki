@@ -68,8 +68,8 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $02D2 | MOUSE_TRIG | Mouse |  | $80F723 | Stores the button trigger status of the SNES mouse |
 | $02D4 | MOUSE_PREV | Mouse |  | $80F726 | Stores the previous switch status of the SNES mouse |
 | $02D6 | JOY1_CON | Joypad |  | $80F734 | Stores the connection status of joypad 1 |
-| $035A<br>$035B | CURR_SELECTED_ITEM | Inventory |  |  | Stores the index of the currently highlighted item in the inventory screen |
-| $035C<br>$035D | PREV_SELECTED_ITEM | Inventory |  |  | Stores the index of the previously highlighted item in the inventory screen |
+| $035A<br>$035B | CURR_SELECTED_ITEM_L<br>CURR_SELECTED_ITEM_H | Inventory |  |  | Stores the index of the currently highlighted item in the inventory screen |
+| $035C<br>$035D | PREV_SELECTED_ITEM_L<br>PREV_SELECTED_ITEM_H | Inventory |  |  | Stores the index of the previously highlighted item in the inventory screen |
 | $0374 | DIALOG_PROP | Dialog Box | $80EF67 || Stores the properties of the currently drawn dialog box |
 | $03F3 | BOROMIR_HORN_USES | Inventory |  |  | Stores the number of times the Horn of Boromir was used |
 | $03F5 | STUN_ORCS_TROLLS | Gameplay |  |  | Stores the stun state of orcs and trolls after using the Horn of Boromir |
