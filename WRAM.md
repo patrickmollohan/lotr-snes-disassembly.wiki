@@ -3,7 +3,7 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 
 | Address | Symbol | Purpose | Read | Write | Notes |
 |---------|:------:|:-------:|:----:|:-----:|-------|
-| $0034 | TEMP | General | $80EF72 | $80EF60 | Stores temporary values such as the last frame of a dialog box or total strength/defense |
+| $0032<br>$0034 | TEMP | General | $80EF72 | $80EF60 | Stores temporary values such as the last frame of a dialog box or total strength/defense |
 | $0092<br>$0093 | GOLD_L<br>GOLD_H | Inventory |  |  | Stores the current gold count |
 | $00C2<br>$00C3 | DIALOG_LINE_L<br>DIALOG_LINE_H | Dialog Box |  |  | Stores the index of the string to be displayed in the dialog box |
 | $021A | SELECTED_CHAR | Character Stats |  |  | Stores the currently selected character on the character stats screen |
@@ -73,6 +73,7 @@ This is a table for documenting WRAM addresses and their purposes. The informati
 | $0374 | DIALOG_PROP | Dialog Box | $80EF67 || Stores the properties of the currently drawn dialog box |
 | $03F3 | BOROMIR_HORN_USES | Inventory |  |  | Stores the number of times the Horn of Boromir was used |
 | $03F5 | STUN_ORCS_TROLLS | Gameplay |  |  | Stores the stun state of orcs and trolls after using the Horn of Boromir |
+| $0400 | SCREEN_BRIGHTNESS | Brightness |  |  | Stores the screen's brightness state |
 | $0407 | CURR_FRAME | Frame Count | $80EF59<br>$80EF6F | $80854D<br>$8086A7 | Stores the frame count |
 | $0465 | JOY1_STATE | Joypad | $80EF62 |  | Stores the current state of joypad 1 |
 | $128F<br>$1290 | PLAYER_X_L<br>PLAYER_X_H | Position |  |  | Stores the player's current X position |
